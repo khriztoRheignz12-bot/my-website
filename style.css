@@ -10,6 +10,15 @@ header {
   background-color: #0f766e;
   color: white;
   padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
 }
 
 nav a {
@@ -17,10 +26,6 @@ nav a {
   margin-right: 1rem;
   text-decoration: none;
   font-weight: bold;
-}
-
-nav a:hover {
-  text-decoration: underline;
 }
 
 main {
@@ -35,20 +40,22 @@ footer {
   background-color: #222;
   color: white;
 }
-/* Flexbox: name on the left, menu on the right */
-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
+
+#theme-btn {
+  background: white;
+  color: #0f766e;
+  border: none;
+  padding: 0.3rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
 }
 
-header h1 {
-  margin: 0;
-  font-size: 1.5rem;
+body.dark {
+  background-color: #111;
+  color: #eee;
 }
 
-/* Mobile view: for screens narrower than 600px */
 @media (max-width: 600px) {
   header {
     flex-direction: column;
